@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Venture Shore LLC</title>
+<meta name="claude:search" content="Company website for Venture Shore LLC, a Wyoming parent company for e-commerce brands. A single black and white page with a soft mesh background and scroll reveals, with company details, approach, FAQ and contact.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--mute:#5d5d61;--line:rgba(17,17,17,.13);--bg:#fafaf8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:inherit;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 "Instrument Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(at 12% 8%,#dcdcdf 0,transparent 42%),radial-gradient(at 92% 18%,#e6e6e9 0,transparent 40%),radial-gradient(at 70% 75%,#dedee1 0,transparent 45%),radial-gradient(at 8% 92%,#e8e8ea 0,transparent 40%),var(--bg)}
+h1{font-size:clamp(2.7rem,8vw,5.6rem);line-height:1.02;letter-spacing:-.045em;font-weight:600;margin-bottom:20px}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);line-height:1.15;letter-spacing:-.025em;font-weight:600;margin-bottom:10px}
+h3{font-size:1.05rem;font-weight:600}
+.w{max-width:1040px;margin:auto;padding-inline:clamp(20px,4vw,36px)}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-block:18px;border-bottom:1px solid var(--line)}
+nav a{text-decoration:none;font-weight:500}
+nav div{display:flex;gap:22px}
+.logo{font-weight:700}
+.hero{padding-block:clamp(48px,8vw,88px) 40px}
+.hero p{color:var(--mute);font-size:1.1rem;max-width:34rem;margin-bottom:24px}
+.line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.line span{display:block;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+.line+.line span{animation-delay:.12s}
+.hero p,.btn,.facts{animation:fade .9s .45s both}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:12px 24px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn:hover{background:#3a3a3e}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px;margin-top:48px;padding-top:20px;border-top:1px solid var(--ink)}
+dt{color:var(--mute);font-size:.85rem}
+dd{font-weight:500}
+section{padding-block:48px;border-top:1px solid var(--line)}
+.two{display:grid;gap:24px}
+.lead,.card p,li p,details p{color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin-top:24px}
+.card{background:rgba(255,255,255,.65);border:1px solid var(--line);border-radius:10px;padding:20px}
+ol{list-style:none;counter-reset:s}
+li{counter-increment:s;display:flex;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+li::before{content:counter(s);font-weight:600;min-width:14px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+details p{padding-top:8px}
+.contact{display:grid;gap:24px;padding-block:48px}
+.contact dd{margin-bottom:12px;overflow-wrap:anywhere}
+#contact{border-top:1px solid var(--ink)}
+footer{padding-block:20px;border-top:1px solid var(--line);font-size:.85rem;color:var(--mute)}
+@media(min-width:760px){.two,.contact{grid-template-columns:1fr 1.6fr;gap:48px}}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@keyframes rise{from{transform:translateY(105%)}}
+@keyframes fade{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<nav class="w"><a class="logo" href="#">Venture Shore</a><div><a href="#services">Services</a><a href="#ecommerce">E-commerce</a><a href="#contact">Contact</a></div></nav>
+<div class="w hero">
+<div><h1><span class="line"><span>The company</span></span><span class="line"><span>behind the brands.</span></span></h1><p>Venture Shore LLC is a parent company offering website creation and digital marketing, and building its own e-commerce brands.</p><a class="btn" href="#contact">Start a conversation</a></div>
+<dl class="facts">
+<div><dt>Legal name</dt><dd>Venture Shore LLC</dd></div>
+<div><dt>Company type</dt><dd>Limited liability company</dd></div>
+<div><dt>Registered in</dt><dd>Wyoming, United States</dd></div>
+<div><dt>Focus</dt><dd>Websites, digital marketing and e-commerce</dd></div>
+</dl>
+</div>
+</header>
+<main>
+<section id="services"><div class="w">
+<div class="two"><h2>Services</h2><p class="lead">Website creation and digital marketing for businesses.</p></div>
+<div class="cards">
+<div class="card"><h3>Website creation</h3><p>Designing and building websites for businesses, made to work well on phones and computers.</p></div>
+<div class="card"><h3>Digital marketing</h3><p>Online marketing that helps businesses reach customers and promote what they offer.</p></div>
+</div>
+</div></section>
+<section id="ecommerce"><div class="w two">
+<h2>E-commerce</h2>
+<p class="lead">Alongside our client services, we create and run our own online brands, including through dropshipping, where suppliers ship orders straight to the buyer.</p>
+</div></section>
+<section id="approach"><div class="w two">
+<div><h2>How a brand comes to life</h2><p class="lead">Every brand follows the same path.</p></div>
+<ol>
+<li><div><h3>Research</h3><p>We look for a clear customer need and a product that meets it.</p></div></li>
+<li><div><h3>Source</h3><p>We choose suppliers and check product quality and delivery times.</p></div></li>
+<li><div><h3>Launch</h3><p>We set up the brand and its store, then open for orders.</p></div></li>
+<li><div><h3>Improve</h3><p>Customer feedback shapes what we change next.</p></div></li>
+</ol>
+</div></section>
+<section><div class="w two">
+<h2>Common questions</h2>
+<div>
+<details><summary>What is Venture Shore?</summary><p>A parent company that offers website and digital marketing services and runs its own e-commerce brands.</p></details>
+<details><summary>Where is the company registered?</summary><p>In Wyoming, United States, as a limited liability company.</p></details>
+<details><summary>Can suppliers or partners get in touch?</summary><p>Yes. Email us with a short note about your company and what you have in mind.</p></details>
+</div>
+</div></section>
+</main>
+<div id="contact">
+<div class="w contact">
+<div><h2>Let’s talk</h2><p>Suppliers, partners and customers are welcome to write.</p></div>
+<dl>
+<dt>Email</dt><dd><a href="mailto:VentureShore@gmail.com">VentureShore@gmail.com</a></dd>
+<dt>Phone</dt><dd><a href="tel:+15057336579">+1 (505) 733-6579</a></dd>
+<dt>Mailing address</dt><dd>30 N Gould St, Ste R, Sheridan, WY 82801, United States</dd>
+</dl>
+</div>
+<footer class="w">© 2026 Venture Shore LLC. All rights reserved.</footer>
+</div>
+<script>
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('section h2,.lead,.card,li,details,.contact>*').forEach(function(el){el.classList.add('reveal');o.observe(el)})}
+</script>
+</body>
+</html>
